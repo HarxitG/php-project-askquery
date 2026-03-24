@@ -53,9 +53,17 @@ C:\xampp\htdocs\AskQuery
 
 ### 4. Create Database
 
-Open phpMyAdmin and run:
+1. Create database:
 ```bash
 CREATE DATABASE discuss;
+```
+
+2. Import the SQL file:
+```bash
+- Open phpMyAdmin
+- Select database `discuss`
+- Click Import
+- Upload `database/discuss.sql`
 ```
 ### 5. Configure Database
 
